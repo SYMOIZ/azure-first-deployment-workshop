@@ -83,8 +83,6 @@ Get Microsoft certified for free.
 
 ### 👉 [Microsoft Data Days 2026: Free certification exam vouchers (DP-800, DP-700, DP-600)](https://techcommunity.microsoft.com/discussions/partnerskillingswitzerland/microsoft-data-days-2026-free-certification-exam-vouchers-%E2%80%93-dp-800-dp-700-dp-600/4569622/?studentamb_626795)
 
-### 👉 [Microsoft Free Certifications 2026](https://github.com/SYMOIZ/Microsoft-Free-Certifications-2026)
-
 More free exam vouchers, which certification to start with (AZ-900 is a great first one), and study resources.
 
 ---
