@@ -1,0 +1,39 @@
+# Checks the workshop repository on every push and pull request.
+# It never deploys anything and needs no secrets.
+
+name: Validate repository
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Links, images, config and scripts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Check Markdown links, image paths, JSON files and secrets
+        run: node scripts/validate-repo.mjs
+
+      - name: Check shell script syntax
+        run: bash -n scripts/verify-azure-cli.sh
+
+      - name: Check PowerShell script syntax
+        shell: pwsh
+        run: |
+          $errors = $null
+          [System.Management.Automation.Language.Parser]::ParseFile("$PWD/scripts/verify-azure-cli.ps1", [ref]$null, [ref]$errors) | Out-Null
+          if ($errors.Count -gt 0) { $errors | ForEach-Object { Write-Error $_.Message }; exit 1 }
+          Write-Host "verify-azure-cli.ps1 parsed without errors."

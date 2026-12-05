@@ -1,0 +1,352 @@
+/* Azure First Deployment Workshop - styles
+   Plain CSS, no frameworks. Mobile-first and responsive. */
+
+:root {
+  --azure-blue: #0078d4;
+  --azure-blue-dark: #005a9e;
+  --azure-blue-light: #e5f1fb;
+  --success: #107c10;
+  --success-bg: #dff6dd;
+  --error: #a4262c;
+  --text: #1b1b1b;
+  --text-muted: #5c5c5c;
+  --background: #f5f7fa;
+  --surface: #ffffff;
+  --border: #dde3ea;
+  --radius: 12px;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.06), 0 8px 24px rgba(0, 0, 0, 0.04);
+  --font: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--background);
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* Accessibility: skip link appears when focused with the keyboard */
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0.5rem;
+  background: var(--surface);
+  color: var(--azure-blue-dark);
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  z-index: 10;
+}
+
+.skip-link:focus {
+  left: 0.5rem;
+}
+
+/* Header */
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 60px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.6rem;
+}
+
+.brand {
+  font-weight: 600;
+  color: var(--azure-blue-dark);
+}
+
+.badge {
+  margin-left: auto;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  background: var(--azure-blue-light);
+  color: var(--azure-blue-dark);
+}
+
+.badge.is-azure {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, var(--azure-blue) 0%, #2b88d8 55%, #50e6ff 140%);
+  color: #ffffff;
+  padding: 3rem 0 4.5rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+  font-weight: 600;
+  opacity: 0.9;
+  margin: 0 0 0.5rem;
+}
+
+.hero h1 {
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  line-height: 1.2;
+  margin: 0 0 1rem;
+}
+
+.lead {
+  font-size: 1.15rem;
+  max-width: 46rem;
+  margin: 0;
+}
+
+/* Cards */
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  margin-top: -2.5rem;
+}
+
+@media (min-width: 720px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 1.3rem;
+}
+
+/* Form */
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.input-row {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+input[type="text"] {
+  flex: 1 1 12rem;
+  font: inherit;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid #8a8886;
+  border-radius: 8px;
+  min-width: 0;
+}
+
+input[type="text"]:focus {
+  outline: 3px solid var(--azure-blue-light);
+  border-color: var(--azure-blue);
+}
+
+.button {
+  font: inherit;
+  font-weight: 600;
+  color: #ffffff;
+  background: var(--azure-blue);
+  border: none;
+  border-radius: 8px;
+  padding: 0.65rem 1.2rem;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.button:hover {
+  background: var(--azure-blue-dark);
+}
+
+.button:focus-visible,
+a:focus-visible,
+input[type="checkbox"]:focus-visible {
+  outline: 3px solid #ffb900;
+  outline-offset: 2px;
+}
+
+.form-error {
+  color: var(--error);
+  margin: 0.5rem 0 0;
+  font-weight: 600;
+}
+
+.welcome-message {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 8px;
+  background: var(--success-bg);
+  color: var(--success);
+  font-weight: 600;
+  animation: pop-in 0.3s ease-out;
+}
+
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Lists */
+.steps {
+  padding-left: 1.25rem;
+}
+
+.steps li {
+  margin-bottom: 0.35rem;
+}
+
+.checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.checklist label {
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.35rem 0;
+  cursor: pointer;
+}
+
+.checklist input {
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--azure-blue);
+}
+
+.progress-text {
+  font-weight: 600;
+  color: var(--azure-blue-dark);
+  margin-bottom: 0;
+}
+
+/* Info panel */
+.info-panel {
+  margin-top: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.info-panel > h2 {
+  font-size: 1.3rem;
+}
+
+.info-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  margin: 0;
+}
+
+@media (min-width: 720px) {
+  .info-list {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.info-list div {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.9rem 1rem;
+}
+
+.info-list dt {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.info-list dd {
+  margin: 0.25rem 0 0;
+  font-weight: 600;
+  word-break: break-word;
+}
+
+/* Text helpers */
+.muted {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+code {
+  font-family: Consolas, "Cascadia Mono", monospace;
+  background: var(--azure-blue-light);
+  padding: 0.05rem 0.35rem;
+  border-radius: 4px;
+  font-size: 0.92em;
+}
+
+a {
+  color: var(--azure-blue-dark);
+}
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  padding: 1.25rem 0;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0.25rem 0;
+}
+
+/* 404 page */
+.not-found {
+  text-align: center;
+  padding: 4rem 1.25rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
