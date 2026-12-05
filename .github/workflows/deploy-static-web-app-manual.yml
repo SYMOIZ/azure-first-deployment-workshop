@@ -33,7 +33,7 @@ jobs:
           echo "Deployment token secret found."
 
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Deploy to Azure Static Web Apps
         id: deploy
