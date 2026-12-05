@@ -11,7 +11,7 @@
 
 Go to **<https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account>** and click **Try Azure for free**.
 
-![Azure account page with the Try Azure for free button](../screenshots/02-free-account-page.png)
+![Azure account page with the Try Azure for free button](../screenshots/02-free-account-page.jpg)
 
 ### Step 2: Sign in
 
@@ -29,11 +29,11 @@ Tick the agreement → **Sign up**.
 
 Go to **<https://portal.azure.com>** → search **Subscriptions**.
 
-![Searching Subscriptions in the Azure Portal](../screenshots/03-search-subscriptions.png)
+![Searching Subscriptions in the Azure Portal](../screenshots/03-search-subscriptions.jpg)
 
 You should see your subscription with status **Active** and your remaining credit. ✅
 
-![Subscription page showing status Active and remaining free credit](../screenshots/04-subscription-active.png)
+![Subscription page showing status Active and remaining free credit](../screenshots/04-subscription-active.jpg)
 
 ---
 

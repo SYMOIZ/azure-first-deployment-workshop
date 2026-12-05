@@ -9,7 +9,7 @@
 
 Go to **<https://azure.microsoft.com/en-us/free/students/>** and click **Start free**.
 
-![Azure for Students page with the Start free button](../screenshots/01-students-page.png)
+![Azure for Students page with the Start free button](../screenshots/01-students-page.jpg)
 
 ### Step 2: Sign in
 
@@ -30,11 +30,11 @@ Fill in your details → verify your phone with the code → tick the agreement 
 
 Go to **<https://portal.azure.com>** → search **Subscriptions**.
 
-![Searching Subscriptions in the Azure Portal](../screenshots/03-search-subscriptions.png)
+![Searching Subscriptions in the Azure Portal](../screenshots/03-search-subscriptions.jpg)
 
 You should see **Azure for Students** with status **Active**. ✅
 
-![Subscription page showing status Active](../screenshots/04-subscription-active.png)
+![Subscription page showing status Active](../screenshots/04-subscription-active.jpg)
 
 ---
 
