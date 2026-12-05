@@ -48,7 +48,7 @@ gh repo edit --template
 ## After publishing
 
 - Check the **Actions** tab: the **Validate repository** workflow should pass (✅).
-- Replace `<WORKSHOP_OWNER>` in [prerequisites/windows-setup.md](../prerequisites/windows-setup.md#6-get-the-workshop-files) with your GitHub username.
+- If you publish under a different account, replace `SYMOIZ` in [prerequisites/windows-setup.md](../prerequisites/windows-setup.md#6-get-the-workshop-files) with your GitHub username.
 - Replace placeholder screenshots: [screenshot checklist](screenshot-checklist.md).
 - Re-check offers and prices on the official pages shortly before each workshop, and update the "Facts checked" dates.
 

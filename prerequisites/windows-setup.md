@@ -180,11 +180,11 @@ You need a copy of this repository on your computer. The simplest way is with Gi
 
 ```powershell
 cd $HOME\Documents
-git clone https://github.com/<WORKSHOP_OWNER>/azure-first-deployment-workshop.git
+git clone https://github.com/SYMOIZ/azure-first-deployment-workshop.git
 cd azure-first-deployment-workshop
 ```
 
-Replace `<WORKSHOP_OWNER>` with the GitHub username your instructor gives you. (The deployment guide shows how to create **your own copy** on GitHub; you do not need to clone first if you follow that route.)
+If your instructor uses a different copy, replace `SYMOIZ` with their GitHub username. (The deployment guide shows how to create **your own copy** on GitHub; you do not need to clone first if you follow that route.)
 
 ---
 

@@ -8,6 +8,9 @@ You have never used Microsoft Azure? Perfect. This repository was written for yo
 
 By the end of this workshop you will have a real website running on the internet, hosted by Microsoft Azure, with a public URL you can share with friends.
 
+| 📸 [**See every screenshot on one page**](screenshots/README.md) | 🎓 [**Get Microsoft and Azure certifications for free**](#16-free-microsoft-and-azure-certifications) |
+|---|---|
+
 ---
 
 ## Table of contents
@@ -27,6 +30,8 @@ By the end of this workshop you will have a real website running on the internet
 13. [Glossary: words you will hear today](#13-glossary-words-you-will-hear-today)
 14. [Official documentation](#14-official-documentation)
 15. [For workshop maintainers](#15-for-workshop-maintainers)
+16. [Free Microsoft and Azure certifications](#16-free-microsoft-and-azure-certifications)
+17. [Screenshot gallery](#17-screenshot-gallery)
 
 ---
 
@@ -364,6 +369,36 @@ All facts in this workshop were checked against official Microsoft documentation
   ```powershell
   node scripts/validate-repo.mjs
   ```
+
+---
+
+## 16. Free Microsoft and Azure certifications
+
+Finished the workshop? Your next step is a certification. **Azure Fundamentals (AZ-900)** is the usual first one, and it covers what you practised today.
+
+Microsoft regularly runs offers that make certification exams free (for example through Microsoft Learn challenges, Virtual Training Days, Microsoft Learn Student Ambassadors and Azure for Students benefits). These offers change often, so they are collected and kept up to date in a separate repository:
+
+### 👉 [Microsoft Free Certifications 2026](https://github.com/SYMOIZ/Microsoft-Free-Certifications-2026)
+
+There you will find:
+
+- current free certification and free exam voucher opportunities,
+- which certification to start with,
+- learning resources and study guides.
+
+> Always register for exams and vouchers through official Microsoft pages (`microsoft.com` or `learn.microsoft.com`). Never pay anyone for a "free" voucher.
+
+---
+
+## 17. Screenshot gallery
+
+Want to see what every step looks like before you start? All screenshots are on one page, grouped by step:
+
+### 👉 [Open the screenshot gallery](screenshots/README.md)
+
+Images marked ✅ are real captures. Images marked ⏳ are labelled placeholders that will be replaced with real screenshots.
+
+---
 
 ## License
 
