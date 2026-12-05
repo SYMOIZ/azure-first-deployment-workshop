@@ -1,6 +1,17 @@
-# Azure Account Setup + Free Certifications
+# Azure: Setup, Subscription, Certification & Quiz
 
-Create your free Azure account in 5 steps, then get Microsoft certified for free.
+Everything you need, on one page.
+
+| # | Section | What you do |
+|---|---|---|
+| 1 | [☁️ Azure Setup](#1-azure-setup) | Create your free Azure account |
+| 2 | [🔑 Azure Subscription](#2-azure-subscription) | Check your subscription is Active |
+| 3 | [🎓 Azure Certification](#3-azure-certification) | Get free certification exam vouchers |
+| 4 | [📝 Quiz](#4-quiz) | Test what you learned |
+
+---
+
+## 1. Azure Setup
 
 **Pick one option:**
 
@@ -9,13 +20,10 @@ Create your free Azure account in 5 steps, then get Microsoft certified for free
 | **For** | Full-time university students | Anyone new to Azure |
 | **Credit card** | ❌ Not needed | ✅ Needed (only to verify you) |
 | **Free credit** | $100 for 12 months | $200 for 30 days |
-| **Go to** | [Option A steps](#-option-a-azure-for-students) | [Option B steps](#-option-b-azure-free-account) |
 
 > Student? Try Option A first. If Microsoft can't verify you, use Option B.
 
----
-
-## 🎓 Option A: Azure for Students
+### 🎓 Option A: Azure for Students
 
 **You need:** your university email + your phone. **No card.**
 
@@ -31,11 +39,9 @@ Create your free Azure account in 5 steps, then get Microsoft certified for free
 
 **Step 4.** Fill in your details → verify your phone with the code → tick the agreement → **Sign up**.
 
-**Step 5.** [Check it worked](#-check-it-worked) ⬇
+➡️ Now go to [2. Azure Subscription](#2-azure-subscription).
 
----
-
-## 💳 Option B: Azure Free Account
+### 💳 Option B: Azure Free Account
 
 **You need:** an email, your phone, and a credit/debit card (not prepaid).
 
@@ -51,31 +57,43 @@ Create your free Azure account in 5 steps, then get Microsoft certified for free
 
 **Step 4.** Tick the agreement → **Sign up**.
 
-**Step 5.** [Check it worked](#-check-it-worked) ⬇
-
 > The credit ends after 30 days or when it is used up. Then the account simply stops.
+
+➡️ Now go to [2. Azure Subscription](#2-azure-subscription).
 
 ---
 
-## ✅ Check it worked
+## 2. Azure Subscription
 
-Same for both options.
+Check your account is ready. Same for both options.
 
-Go to **<https://portal.azure.com>** → type **Subscriptions** in the search bar.
+**Step 1.** Go to **<https://portal.azure.com>** → type **Subscriptions** in the search bar.
 
 ![Searching Subscriptions in the Azure Portal](.github/images/search-subscriptions.jpg)
 
-Open your subscription. **Status: Active** = you're done! 🎉
+**Step 2.** Open your subscription. **Status: Active** = you're done! 🎉
 
 ![Subscription page showing status Active and remaining free credit](.github/images/subscription-active.jpg)
 
 ---
 
-## 🎓 Get free Microsoft certifications
+## 3. Azure Certification
+
+Get Microsoft certified for free.
+
+### 👉 [Microsoft Data Days 2026: Free certification exam vouchers (DP-800, DP-700, DP-600)](https://techcommunity.microsoft.com/discussions/partnerskillingswitzerland/microsoft-data-days-2026-free-certification-exam-vouchers-%E2%80%93-dp-800-dp-700-dp-600/4569622/?studentamb_626795)
 
 ### 👉 [Microsoft Free Certifications 2026](https://github.com/SYMOIZ/Microsoft-Free-Certifications-2026)
 
-Free exam vouchers, which certification to start with (AZ-900 is a great first one), and study resources.
+More free exam vouchers, which certification to start with (AZ-900 is a great first one), and study resources.
+
+---
+
+## 4. Quiz
+
+Test what you learned today:
+
+### 👉 [Take the Azure quiz](https://megaexams.com/e/jibxkr)
 
 ---
 
